@@ -30,8 +30,7 @@ int main()
 
     // На английском из-за странного отображения кириллицы
     cout << "Addition, Subtraction and Multiplication" << endl << endl;
-    cout << "Please choose the operation to perform and input your values. Formats: a+b | a-b | a*b"
-         << endl;
+    cout << "Please choose the operation to perform and input your values. Formats: a+b | a-b | a*b" << endl;
 
     cin >> x >> oper >> y; // Создание уравнения
     result = Calculate(x, oper, y);
