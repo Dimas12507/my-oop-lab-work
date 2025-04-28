@@ -1,5 +1,5 @@
 // Эта программа работает как калукулятор, она позволяет произвести сложение, вычитание и умножение двух чисел.
-// Для сложения нужно ввести плюс в качестве знака, для вычитания - минус, и для умножения - звездочку.
+// Для сложения нужно ввести плюс в качестве знака, для вычитания - минус, для умножения - звездочку, для деления - дробь.
 // Примеры: 2+2, 4-5, 3*7
 
 #include <iostream>
@@ -21,6 +21,8 @@ int main()
     assert(abs(Calculate(6, '-', 3)) == 3);
     assert(abs(Calculate(2, '*', 2)) == 4);
     assert(abs(Calculate(1, '*', 8)) == 8);
+    assert(abs(Calculate(6, '/', 2)) == 3);
+    assert(abs(Calculate(15, '/', 3)) == 5);
 
     // Подготовка значений к пользовательскому вводу
     double x = 0.0;  
@@ -30,7 +32,7 @@ int main()
 
     // На английском из-за странного отображения кириллицы
     cout << "Addition, Subtraction and Multiplication" << endl << endl;
-    cout << "Please choose the operation to perform and input your values. Formats: a+b | a-b | a*b" << endl;
+    cout << "Please choose the operation to perform and input your values. Formats: a+b | a-b | a*b | a/b" << endl;
 
     cin >> x >> oper >> y; // Создание уравнения
     result = Calculate(x, oper, y);
